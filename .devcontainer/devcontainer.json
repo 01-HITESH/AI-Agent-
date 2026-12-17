@@ -1,0 +1,19 @@
+{
+  "name": "Node.js + pnpm",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "npm.packageManager": "pnpm",
+        "npm.scriptRunner": "pnpm"
+      },
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+  "onCreateCommand": "corepack enable",
+  "postCreateCommand": "pnpm install --frozen-lockfile",
+  "forwardPorts": [3000]
+}   
